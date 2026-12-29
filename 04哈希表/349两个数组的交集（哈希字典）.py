@@ -12,7 +12,7 @@
 
 from collections import *
 
-def intersection(self,nums1:list[int],nums2:list[int])->list[int]:
+def intersection(nums1:list[int],nums2:list[int])->list[int]:
     dic = defaultdict(int)
     res = []
     for n in nums1:
