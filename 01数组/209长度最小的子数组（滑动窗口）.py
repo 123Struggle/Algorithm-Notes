@@ -1,5 +1,5 @@
 class Solution:
-    def minSubArayLen(self,target:int,nums:list[int]) -> int:
+    def minSubArrayLen(self,target:int,nums:list[int]) -> int:
         n = len(nums)
         min_len = float('inf') #设置为无穷大
         left = 0

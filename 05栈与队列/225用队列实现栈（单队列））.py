@@ -3,7 +3,7 @@
 """
 from collections import deque
 
-class Mystack:
+class MyStack:
     def __init__(self):
         self.q = deque()
 

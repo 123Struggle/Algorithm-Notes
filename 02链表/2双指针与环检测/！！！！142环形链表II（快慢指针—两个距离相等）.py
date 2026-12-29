@@ -3,7 +3,7 @@ class ListNode:
         self.val = val
         self.next = next
 class Solution:
-    def detectCyle(self,head:ListNode) -> ListNode:
+    def detectCycle(self,head:ListNode) -> ListNode:
         slow = head
         fast = head
         while fast and fast.next:
@@ -27,5 +27,5 @@ if __name__ == "__main__":
     n3.next = n1
 
     sol = Solution()
-    res = sol.detectCyle(n0)
+    res = sol.detectCycle(n0)
     print(res.val)

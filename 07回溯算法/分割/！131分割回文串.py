@@ -1,5 +1,5 @@
 class  Solution:
-    def partition(self,s:str) -> list[list[int]]:
+    def partition(self,s:str) -> list[list[str]]:
         res = []
         path = []
         def backtrack(start_index):

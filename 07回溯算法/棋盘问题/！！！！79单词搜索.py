@@ -10,7 +10,7 @@ class Solution:
                 return False
 
             #2.找到完整单词
-            if index == len(word):
+            if index == len(word) - 1:
                 return True
 
             #3.标记当前位置，防止重复使用

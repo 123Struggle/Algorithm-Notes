@@ -2,7 +2,7 @@
 
 # from typing import List
 class Solution:
-    def rearch(self,nums:list[int],target:int) -> int:
+    def search(self,nums:list[int],target:int) -> int:
         left,right = 0,len(nums) - 1  #左闭右闭区间
         while  left <= right:#  有等于！！！
             mid = left + (right - left) // 2    #记住： //向下取整   /是浮点数
@@ -19,7 +19,7 @@ if __name__ == '__main__':
     nums = list(map(int,input_nums.split()))  #记住：map，可以把字符串转变为数组
     target = int(input("请输入要查找的目标数字："))
     sol = Solution()
-    res = sol.rearch(nums,target)
+    res = sol.search(nums,target)
     if res == -1:
         print(f"数字{target}不在数组中")
     else:

@@ -1,5 +1,5 @@
 class Solution:
-    def geerateParenthesis(self,n:int) -> list[int]:
+    def generateParenthesis(self,n:int) -> list[str]:
         res = []
         path = []
         def backtrack(left,right):

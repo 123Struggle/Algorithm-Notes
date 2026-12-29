@@ -4,7 +4,7 @@
 #4.遍历顺序：从左往右
 #5.返回结果：return dp[n - 1]
 class Solution:
-    def rob(self,nums:list[int]) -> list[int]:
+    def rob(self,nums:list[int]) -> int:
         n = len(nums)
 
         #1.只有一间房屋

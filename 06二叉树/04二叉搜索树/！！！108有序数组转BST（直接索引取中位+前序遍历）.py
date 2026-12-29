@@ -38,7 +38,7 @@ def level_order(root):
             res.append(None)
 
     #去掉末尾多余的空节点
-    while res and res[-1]:
+    while res and res[-1] is None:
         res.pop()
 
     return res

@@ -2,7 +2,7 @@
     滑动窗口有点双指针那种味道
 '''
 
-def lengthOfLongestSubstring(self,s:str)->int:
+def lengthOfLongestSubstring(s:str)->int:
     char_set =  set()
     left = 0
     right = 0

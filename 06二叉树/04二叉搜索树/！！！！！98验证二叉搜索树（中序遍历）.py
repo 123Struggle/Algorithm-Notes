@@ -21,7 +21,7 @@ class Solution:
 
         self.prev = node.val
 
-        self.inorder(node.right)
+        return self.inorder(node.right)
 
 if __name__ == "__main__":
     # 合法的二叉搜索树

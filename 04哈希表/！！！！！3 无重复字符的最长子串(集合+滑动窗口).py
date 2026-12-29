@@ -6,6 +6,7 @@ def lengthOfLongestSubstring(self,s:str)->int:
     char_set =  set()
     left = 0
     right = 0
+    res = 0
 
     for right in range(len(s)):
         #如果当前字符已经在窗口

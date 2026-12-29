@@ -25,7 +25,7 @@ class MyQueue:#单调队列（从大到小）
 
 
 class Solution:
-    def maxSlidingWindow(self,nums:List[int],k:int) -> List[int]:
+    def maxSlidingWindow(self,nums:list[int],k:int) -> list[int]:
         que = MyQueue()
         result = []
         for i in range(k):  #先将前k的元素放进队列

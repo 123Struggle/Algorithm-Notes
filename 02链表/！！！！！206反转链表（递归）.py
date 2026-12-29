@@ -9,9 +9,11 @@ def reverseList(head:ListNode) -> ListNode:
         return head
 
     #递归反转后面的链表
-    new_head = ListNode(head.next)
-    head.next.next  = head
+    new_head = reverseList(head.next)
+
+    head.next.next = head
     head.next = None
+
     return new_head
 
 

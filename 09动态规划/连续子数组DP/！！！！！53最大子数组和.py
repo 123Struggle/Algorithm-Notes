@@ -14,7 +14,7 @@ for i in range(1,n):
 #返回值：return max(dp)
 
 class Solution:
-    def maxSum(self, nums: list[int]) -> int:
+    def maxSubArray(self, nums: list[int]) -> int:
         n = len(nums)
         dp = [0] * (n)
         dp[0] = nums[0]
